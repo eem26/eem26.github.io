@@ -1,0 +1,833 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>丶91丶梦幻丶mv_梦幻MV高清播放_梦幻主题MV合集</title>
+<meta name="description" content="丶91丶梦幻丶mv 是梦幻主题MV的集中展示与播放平台，收录高清梦幻MV、梦幻音乐短片、梦幻二次元影像与剪辑作品，提供整理、推荐与合集浏览。">
+<meta name="keywords" content="丶91丶梦幻丶mv,梦幻MV,梦幻高清MV,梦幻音乐短片,梦幻MV合集">
+<meta name="author" content="丶91丶梦幻丶mv">
+<meta property="og:type" content="website">
+<meta property="og:title" content="丶91丶梦幻丶mv_梦幻MV高清播放_梦幻主题MV合集">
+<meta property="og:description" content="梦幻主题MV集中展示与播放平台，收录高清梦幻MV与音乐短片合集。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d4aff;
+  --brand-deep:#3b1f96;
+  --brand-soft:#eae4ff;
+  --accent:#ff6d9c;
+  --accent-soft:#ffe6ee;
+  --ink:#1f1b34;
+  --ink-2:#4a4466;
+  --ink-3:#7b7694;
+  --line:#e2def3;
+  --bg:#f7f6fd;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(59,31,150,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(12px);
+  background:rgba(247,246,253,.86);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--brand-deep),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.7rem;display:block;font-weight:500;color:var(--ink-3);-webkit-text-fill-color:var(--ink-3);letter-spacing:1px}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem}
+nav.mainnav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;font-weight:600;
+}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .28rem .28rem .9rem}
+.search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:150px;color:var(--ink)}
+.search-box button{border:none;border-radius:999px;background:var(--brand);color:#fff;padding:.4rem .9rem;font-size:.85rem;font-weight:600;transition:transform .2s,background .2s}
+.search-box button:hover{background:var(--brand-deep);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(109,74,255,.28),transparent 60%),
+    radial-gradient(700px 380px at 92% 0%,rgba(255,109,156,.22),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#f2eeff 60%,#fdf3f8 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.2rem}
+.hero-tag{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand-deep);font-size:.78rem;font-weight:700;letter-spacing:1px;padding:.28rem .8rem;border-radius:999px;box-shadow:var(--shadow)}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:.9rem 0 .6rem;letter-spacing:.5px}
+h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--ink-2);font-size:1rem;margin:0 0 1.3rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.72rem 1.35rem;
+  font-size:.95rem;font-weight:700;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),#8b5cff);color:#fff;box-shadow:0 12px 24px rgba(109,74,255,.28)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 16px 30px rgba(109,74,255,.34)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 48px rgba(59,31,150,.18);aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;right:-6%;bottom:-8%;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);width:min(230px,72%);
+}
+.float-card strong{display:block;font-size:.86rem;color:var(--brand-deep)}
+.float-card span{font-size:.76rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:820px;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--accent)}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.35rem 0 .55rem;line-height:1.4}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+h3{font-size:1.06rem;margin:0 0 .5rem}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem;font-weight:800;
+}
+.feature p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* mv cards */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(109,74,255,.25)}
+.mv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.mv-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.mv-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.mv-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.mv-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mv-card:hover .mv-thumb img{transform:scale(1.06)}
+.mv-badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(31,27,52,.72);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.mv-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.mv-body h3{font-size:1rem;margin:0}
+.mv-body p{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.mv-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem;font-size:.78rem;color:var(--ink-3)}
+.mv-actions{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.32rem .7rem;
+  font-size:.78rem;font-weight:600;color:var(--ink-2);transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.is-on{background:var(--accent-soft);border-color:var(--accent);color:#c93d68}
+.empty-state{display:none;padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article / detail list */
+.detail-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.card h3{margin-top:0}
+.card p{font-size:.93rem;color:var(--ink-2)}
+.card + .card{margin-top:1.1rem}
+.hot-list{list-style:none;margin:0;padding:0;counter-reset:hot}
+.hot-list li{counter-increment:hot;display:flex;gap:.75rem;padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem}
+.hot-list li:last-child{border-bottom:none}
+.hot-list li::before{
+  content:counter(hot);flex:0 0 24px;height:24px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-deep);font-size:.78rem;font-weight:800;display:grid;place-items:center;
+}
+.hot-list a{color:var(--ink-2)}
+.hot-list a:hover{color:var(--brand-deep)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .mark{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#2b1668,#5a34c9 55%,#ff6d9c);
+  border-radius:22px;padding:2.4rem 1.8rem;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 22px 44px rgba(59,31,150,.28);
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.95rem;margin:0 0 1.1rem}
+.cta-band .btn{background:#fff;color:var(--brand-deep)}
+.cta-band .btn:hover{background:#f2eeff;color:var(--brand-deep)}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;
+  border-radius:12px;padding:.7rem .9rem;font-size:.9rem;outline:none;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form button{border:none;border-radius:12px;padding:.7rem 1rem;font-weight:800;background:#fff;color:var(--brand-deep);transition:transform .2s}
+.cta-form button:hover{transform:translateY(-2px)}
+
+/* footer */
+footer.site{background:#1c1735;color:#cfc9e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{font-size:.86rem;margin-bottom:.45rem}
+footer.site a{color:#cfc9e6}
+footer.site a:hover{color:#ff9dbc}
+footer.site p{font-size:.86rem;line-height:1.8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8f88ab;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1f1b34;color:#fff;padding:.65rem 1.2rem;border-radius:12px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 12px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(24,20,45,.55);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(480px,100%);box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-top:0}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.tagline{display:inline-flex;gap:.35rem;flex-wrap:wrap;margin-top:.6rem}
+.tagline span{background:var(--brand-soft);color:var(--brand-deep);font-size:.75rem;font-weight:700;padding:.15rem .55rem;border-radius:999px}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.05rem;box-shadow:0 12px 24px rgba(109,74,255,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .hero-figure{order:-1}
+  .float-card{right:2%;bottom:-6%}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .mv-grid{grid-template-columns:repeat(2,1fr)}
+  .detail-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr;padding:2rem 1.4rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .8rem;
+  }
+  nav.mainnav.open{display:block}
+  nav.mainnav ul{flex-direction:column;gap:.2rem}
+  nav.mainnav a{padding:.7rem .8rem}
+  .nav-bar{position:relative;flex-wrap:wrap}
+  .search-box{order:3;width:100%;margin-top:.2rem}
+  .search-box input{width:100%}
+  .grid-3,.mv-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .float-card{position:static;width:100%;margin-top:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo" aria-label="丶91丶梦幻丶mv 品牌标识">丶91丶梦幻丶mv<span>梦幻主题MV集中站</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于梦幻MV</a></li>
+        <li><a href="#works">梦幻MV合集</a></li>
+        <li><a href="#guide">风格解析</a></li>
+        <li><a href="#news">影像动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入联络</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search">
+      <label for="searchInput" style="position:absolute;left:-9999px">搜索梦幻MV</label>
+      <input id="searchInput" type="search" placeholder="搜索梦幻MV标题" autocomplete="off">
+      <button type="submit">查找</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-tag">梦幻MV · 高清影像</span>
+      <h1 id="heroTitle">丶91丶梦幻丶mv，把<em>梦幻</em>的光影装进每一支音乐短片</h1>
+      <p class="lead">丶91丶梦幻丶mv 专注于梦幻主题MV的整理、推荐与播放，从画面通透的高清MV到氛围浓烈的音乐短片，把柔光、星尘与叙事感汇成一站式的梦幻MV观看体验。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览梦幻MV合集</a>
+        <a class="btn btn-ghost" href="#guide">了解风格解析</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>860+</strong><span>梦幻MV收录</span></div>
+        <div><strong>12 组</strong><span>主题风格分类</span></div>
+        <div><strong>4K</strong><span>高清画质标准</span></div>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=80" alt="梦幻主题MV现场舞台灯光与抽象光影氛围" loading="lazy">
+      <div class="float-card">
+        <strong>每周更新梦幻MV精选</strong>
+        <span>柔光叙事 · 星尘氛围 · 高清无损音画</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">ABOUT</span>
+      <h2>什么是梦幻MV：从情绪到画面的完整表达</h2>
+      <p>梦幻MV并不是单一风格，而是一种把音乐情绪放大为视觉画面的创作方式。丶91丶梦幻丶mv 围绕这一主题，把零散的作品整理成可浏览、可比较、可回顾的影像目录，让每一次观看都顺理成章。</p>
+    </div>
+    <div class="grid-3">
+      <article class="feature">
+        <div class="ico" aria-hidden="true">01</div>
+        <h3>画面通透的梦幻MV</h3>
+        <p>梦幻MV强调柔光过渡、浅景深与色彩层次。丶91丶梦幻丶mv 在筛选作品时优先保留高码率源文件，确保雾气质感、星尘颗粒与高光边缘都清晰可辨。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">02</div>
+        <h3>音乐与叙事的同步</h3>
+        <p>一支优秀的梦幻MV，画面节奏应当跟随副歌情绪推进。我们按前奏、铺陈、爆发与收束四个段落标注作品，方便你按情绪挑选合适的梦幻音乐短片。</p>
+      </article>
+      <article class="feature">
+        <div class="ico" aria-hidden="true">03</div>
+        <h3>可回看的影音资料</h3>
+        <p>梦幻MV的价值在于反复观看。站点为每支作品补充创作年份、色调倾向、镜头语言与代表片段说明，让梦幻MV合集不只是列表，而是可查证的影像笔记。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="works" style="background:linear-gradient(180deg,#ffffff,#f4f1ff)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">COLLECTION</span>
+      <h2>梦幻MV合集：按风格筛选你的下一支作品</h2>
+      <p>以下为丶91丶梦幻丶mv 近期整理的代表作品。选择风格标签即可筛选，点击“点赞”或“收藏”可以记录你的偏好，搜索框支持按标题实时过滤。</p>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="梦幻MV风格筛选">
+      <button class="chip is-active" data-filter="all">全部</button>
+      <button class="chip" data-filter="guangguang">柔光人像</button>
+      <button class="chip" data-filter="xingchen">星尘夜曲</button>
+      <button class="chip" data-filter="dongman">梦幻二次元</button>
+      <button class="chip" data-filter="xushi">叙事长镜</button>
+    </div>
+    <div class="mv-grid" id="mvGrid">
+
+      <article class="mv-card" data-cat="guangguang" data-title="晨雾里的柔光人像">
+        <div class="mv-thumb">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" alt="晨雾中的柔光人像梦幻MV画面" loading="lazy">
+          <span class="mv-badge">柔光人像</span>
+        </div>
+        <div class="mv-body">
+          <h3>晨雾里的柔光人像</h3>
+          <p>以清晨薄雾为背景的梦幻MV，用自然光完成肤色与背景的柔和过渡，缓慢推镜贯穿整首副歌。</p>
+          <div class="mv-meta"><span>4K · 2026</span><span>梦幻MV</span></div>
+          <div class="mv-actions">
+            <button class="act like" data-base="128">♡ 点赞 <b>128</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="mv-card" data-cat="xingchen" data-title="星尘夜曲">
+        <div class="mv-thumb">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=80" alt="星尘夜曲梦幻MV中的星空与光轨" loading="lazy">
+          <span class="mv-badge">星尘夜曲</span>
+        </div>
+        <div class="mv-body">
+          <h3>星尘夜曲</h3>
+          <p>长曝光星空与城市霓虹叠合的梦幻MV，节奏克制，把电子音色的空间感直接视觉化。</p>
+          <div class="mv-meta"><span>4K · 2026</span><span>梦幻MV</span></div>
+          <div class="mv-actions">
+            <button class="act like" data-base="96">♡ 点赞 <b>96</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="mv-card" data-cat="dongman" data-title="蝶翼与碎片">
+        <div class="mv-thumb">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80" alt="蝶翼与碎片梦幻二次元MV的绚花色块" loading="lazy">
+          <span class="mv-badge">梦幻二次元</span>
+        </div>
+        <div class="mv-body">
+          <h3>蝶翼与碎片</h3>
+          <p>手绘质感与三维渲染混合的梦幻MV，高饱和度色块在副歌处逐层绽放，适合喜爱二次元画面的观众。</p>
+          <div class="mv-meta"><span>1080P · 2025</span><span>梦幻MV</span></div>
+          <div class="mv-actions">
+            <button class="act like" data-base="211">♡ 点赞 <b>211</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="mv-card" data-cat="xushi" data-title="雨停之前的长镜头">
+        <div class="mv-thumb">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="雨停之前的长镜头梦幻MV中潮湿街道" loading="lazy">
+          <span class="mv-badge">叙事长镜</span>
+        </div>
+        <div class="mv-body">
+          <h3>雨停之前的长镜头</h3>
+          <p>整支梦幻MV以一个连续镜头完成，雨后的反光地面成为天然镜面，情绪随音乐逐步收紧。</p>
+          <div class="mv-meta"><span>4K · 2026</span><span>梦幻MV</span></div>
+          <div class="mv-actions">
+            <button class="act like" data-base="167">♡ 点赞 <b>167</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="mv-card" data-cat="guangguang" data-title="白墙与蒲公英">
+        <div class="mv-thumb">
+          <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=700&q=80" alt="白墙与蒲公英梦幻MV中的逆光白色场景" loading="lazy">
+          <span class="mv-badge">柔光人像</span>
+        </div>
+        <div class="mv-body">
+          <h3>白墙与蒲公英</h3>
+          <p>极简场景下的梦幻MV，白色背景与逆光发丝构成主视觉，蒲公英绒絮以缓速升格呈现。</p>
+          <div class="mv-meta"><span>1080P · 2025</span><span>梦幻MV</span></div>
+          <div class="mv-actions">
+            <button class="act like" data-base="83">♡ 点赞 <b>83</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="mv-card" data-cat="xingchen" data-title="极夜回声">
+        <div class="mv-thumb">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=80" alt="极夜回声梦幻MV的夜空极光影像" loading="lazy">
+          <span class="mv-badge">星尘夜曲</span>
+        </div>
+        <div class="mv-body">
+          <h3>极夜回声</h3>
+          <p>以北欧极夜为素材的梦幻MV，冷调蓝紫与微弱暖光对撞，音画同步率是本站重点推荐之一。</p>
+          <div class="mv-meta"><span>4K · 2026</span><span>梦幻MV</span></div>
+          <div class="mv-actions">
+            <button class="act like" data-base="142">♡ 点赞 <b>142</b></button>
+            <button class="act save">☆ 收藏</button>
+            <button class="act copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="empty-state" id="emptyState">没有找到匹配的梦幻MV，换个关键词试试，例如“星尘”“柔光”“蝴蝶”。</div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">GUIDE</span>
+      <h2>梦幻MV风格解析：看懂光影背后的取舍</h2>
+      <p>梦幻感并非滤镜堆叠，而是曝光、色温、镜头与剪辑共同决定的结果。下面几组解析，帮助你在看梦幻MV时不只看热闹。</p>
+    </div>
+    <div class="detail-grid">
+      <div>
+        <article class="card">
+          <h3>柔光：从光源本身去柔化</h3>
+          <p>多数高质量梦幻MV会在镜头前加入雾化介质，或使用大尺寸柔光箱把硬光打散。这样处理之后，人物的高光边缘不会过曝，皮肤质感与背景雾气的过渡也更自然。观看梦幻MV时，若画面高光区域依然保留细节，说明前期的柔光方案是经过设计的。</p>
+          <div class="tagline"><span>柔光</span><span>高光细节</span><span>梦幻MV</span></div>
+        </article>
+        <article class="card">
+          <h3>色调：低对比与色彩偏移的平衡</h3>
+          <p>梦幻MV常见青蓝阴影配暖橘高光的处理，但过度偏移会让肤色失真。丶91丶梦幻丶mv 在整理作品时会特别留意肤色区域，确保梦幻氛围与人物呈现之间保持可接受的比例。色彩不抢戏，情绪才能落在音乐上。</p>
+          <div class="tagline"><span>色调</span><span>肤色还原</span><span>梦幻MV解析</span></div>
+        </article>
+        <article class="card">
+          <h3>节奏：剪辑点与鼓组的对应</h3>
+          <p>梦幻MV常使用升格镜头，但升格并不等于慢。若剪辑点滞后于鼓点，画面会显得拖沓。我们推荐的梦幻音乐短片，大多在副歌前两拍完成镜头切换，让观众的注意力随着音乐一起被推升。</p>
+          <div class="tagline"><span>剪辑</span><span>升格</span><span>梦幻音乐短片</span></div>
+        </article>
+      </div>
+      <aside>
+        <div class="card">
+          <h3>本周热看梦幻MV</h3>
+          <ol class="hot-list">
+            <li><a href="#works">蝶翼与碎片 · 手绘质感梦幻MV</a></li>
+            <li><a href="#works">极夜回声 · 冷调星尘叙事</a></li>
+            <li><a href="#works">晨雾里的柔光人像</a></li>
+            <li><a href="#works">雨停之前的长镜头</a></li>
+            <li><a href="#works">白墙与蒲公英 · 逆光升格</a></li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>观看小贴士</h3>
+          <p>建议佩戴耳机观看梦幻MV，低频与空间混响是氛围感的重要组成；在亮度较高的屏幕上观看，星尘与雾气质感会更清晰。若画面出现压缩噪点，可在播放器中开启柔和降噪。</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="news" style="background:linear-gradient(180deg,#f4f1ff,#ffffff)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">NEWS</span>
+      <h2>影像动态：梦幻MV的投稿与更新节奏</h2>
+      <p>丶91丶梦幻丶mv 保持稳定更新，以下为近期整理的动态与创作观察，帮助你了解梦幻MV领域正在发生什么。</p>
+    </div>
+    <div class="grid-3">
+      <article class="feature">
+        <h3>月度精选更新上线</h3>
+        <p>十二月精选梦幻MV已归档，本次新增六支4K规格作品，覆盖柔光人像、星尘夜曲与叙事长镜三类风格，重点加强了音轨校验与画面稳定处理。</p>
+      </article>
+      <article class="feature">
+        <h3>大雾天气拍摄笔记</h3>
+        <p>多位创作者反馈，在自然雾气较重的清晨拍摄梦幻MV，能在不使用雾化机的条件下获得更真实的空气感，但需要提前确认镜头防潮与对焦策略。</p>
+      </article>
+      <article class="feature">
+        <h3>二次元梦幻MV的混合作业</h3>
+        <p>手绘与三维混合的梦幻MV制作周期更长，但画面自由度更高。近期多支作品采用分层渲染思路，让蝴蝶、花瓣与光粒的轨迹更加可控。</p>
+      </article>
+      <article class="feature">
+        <h3>播放清晰度说明</h3>
+        <p>梦幻MV对画质较为敏感，低码率会出现色块与高光断层。站点在收录时优先保留无损音轨版本，并对画面边缘做轻度压缩控制，保证观看稳定。</p>
+      </article>
+      <article class="feature">
+        <h3>合集浏览方式升级</h3>
+        <p>现在可以通过风格标签与标题搜索双重筛选梦幻MV合集，收藏状态会在本次会话中保留，方便你在一批作品中反复比较。</p>
+      </article>
+      <article class="feature">
+        <h3>创作者联络通道</h3>
+        <p>若你有完成的梦幻MV希望进入合集，可通过页面底部的联络入口提交作品名称、规格与风格说明，编辑会按画面质量与音画同步表现进行评估。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>常见问题：关于梦幻MV的观看与收藏</h2>
+      <p>以下问题来自读者提问的高频整理，点击标题可展开查看解答。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">梦幻MV和普通MV有什么区别？ <span class="mark">+</span></button>
+        <div class="faq-a"><p>梦幻MV更强调氛围与情绪表达，常见柔光、雾化、色彩偏移与星尘元素，画面服务音乐情绪，而非以真实场景复刻为主。普通MV则更侧重于叙事完整性与场景写实。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">梦幻MV合集多久更新一次？ <span class="mark">+</span></button>
+        <div class="faq-a"><p>丶91丶梦幻丶mv 通常每周整理一次新增作品，每月做一次精选归档。遇到高质量的热门梦幻MV，会提前放入合集并标注收录时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么有的梦幻MV播放时有噪点？ <span class="mark">+</span></button>
+        <div class="faq-a"><p>梦幻MV常用暗光与渐层色调，在压缩后容易出现噪点与色带。可以在播放器里开启柔和降噪，或改用更高码率的播放源，画面会明显更干净。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">收藏和点赞会保留多久？ <span class="mark">+</span></button>
+        <div class="faq-a"><p>收藏与点赞状态保存在当前浏览会话中，关闭页面后会重置。这属于轻量的本地交互，便于你在同一批梦幻MV作品间快速比较。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向梦幻MV合集投稿？ <span class="mark">+</span></button>
+        <div class="faq-a"><p>点击页面下方“加入联络”区域，填写作品名称与简要说明即可。编辑会在一周内给出收录建议，内容以画面质量与音画同步表现为主要判断依据。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>把你的梦幻MV放进精选合集</h2>
+        <p>如果你创作了新的梦幻MV，欢迎在这里登记。我们会依据画面质感、色彩控制与音乐节奏同步情况，决定是否收入梦幻MV合集。</p>
+        <a class="btn" href="#works">先看看已有合集</a>
+      </div>
+      <form class="cta-form" id="joinForm">
+        <label for="joinInput" style="position:absolute;left:-9999px">作品名称</label>
+        <input id="joinInput" type="text" placeholder="输入你的梦幻MV名称" required>
+        <button type="submit">提交投稿意向</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>丶91丶梦幻丶mv</h3>
+        <p>专注梦幻主题MV的整理、推荐与播放，收录高清梦幻MV、梦幻音乐短片与二次元梦幻影像作品，为每一次观看提供清晰、稳定、可回看的体验。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#about">关于梦幻MV</a></li>
+          <li><a href="#works">梦幻MV合集</a></li>
+          <li><a href="#guide">风格解析</a></li>
+          <li><a href="#news">影像动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#works">柔光人像梦幻MV</a></li>
+          <li><a href="#works">星尘夜曲</a></li>
+          <li><a href="#works">梦幻二次元MV</a></li>
+          <li><a href="#works">梦幻MV叙事长镜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用建议</h3>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#join">投稿与联络</a></li>
+          <li><a href="#guide">观看小贴士</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 丶91丶梦幻丶mv · 梦幻主题MV展示站</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-back" id="modalBack">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿已记录</h3>
+    <p id="modalText">感谢你的投稿意向，编辑会在整理梦幻MV合集时优先查看。</p>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"丶91丶梦幻丶mv",
+  "url":"https://www.example.com/",
+  "description":"梦幻主题MV集中展示与播放平台，收录高清梦幻MV与音乐短片合集。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"丶91丶梦幻丶mv"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainnav=document.getElementById('mainnav');
+  navToggle.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainnav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* filter chips */
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.mv-card'));
+  var emptyState=document.getElementById('emptyState');
+  var activeFilter='all';
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(c){
+      var okCat=(activeFilter==='all'||c.dataset.cat===activeFilter);
+      c.style.display=okCat?'':'none';
+      if(okCat) shown++;
+    });
+    emptyState.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeFilter=chip.dataset.filter;
+      document.getElementById('searchInput').value='';
+      applyFilter();
+    });
+  });
+
+  /* search */
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var q=document.getElementById('searchInput').value.trim().toLowerCase();
+    if(!q){
+      chips.forEach(function(c){c.classList.toggle('is-active',c.dataset.filter==='all');});
+      activeFilter='all';
+      applyFilter();
+      showToast('已显示全部梦幻MV');
+      return;
+    }
+    var shown=0;
+    cards.forEach(function(c){
+      var match=c.dataset.title.toLowerCase().indexOf(q)>-1;
+      c.style.display=match?'':'none';
+      if(match) shown++;
+    });
+    chips.forEach(function(c){c.classList.remove('is-active');});
+    emptyState.style.display=shown?'none':'block';
+    showToast(shown?('找到 '+shown+' 支相关梦幻MV'):'没有匹配的梦幻MV');
+  });
+
+  /* like / save / copy */
+  document.querySelectorAll('.mv-card').forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var saveBtn=card.querySelector('.save');
+    var copyBtn=card.querySelector('.copy');
+    likeBtn.addEventListener('click',function(){
+      var on=likeBtn.classList.toggle('is-on');
+      var base=parseInt(likeBtn.dataset.base,10);
+      likeBtn.querySelector('b').textContent=on?base+1:base;
+      likeBtn.innerHTML=(on?'♥ 已赞 ':'♡ 点赞 ')+'<b>'+(on?base+1:base)+'</b>';
+      showToast(on?'已为这支梦幻MV点赞':'已取消点赞');
+    });
+    saveBtn.addEventListener('click',function(){
+      var on=saveBtn.classList.toggle('is-on');
+      saveBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏，观看时可回看':'已取消收藏');
+    });
+    copyBtn.addEventListener('click',function(){
+      var title=card.dataset.title;
+      var text='丶91丶梦幻丶mv · '+title;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('已复制：'+title);},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('已生成分享文案：'+title);
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* join form -> modal */
+  var modalBack=document.getElementById('modalBack');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    document.getElementById('modalText').textContent=text;
+    modalBack.classList.add('show');
+  }
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=document.getElementById('joinInput').value.trim();
+    if(!val){
+      showToast('请先填写梦幻MV名称');
+      return;
+    }
+    openModal('投稿已记录','《'+val+'》已登记为投稿意向，编辑会在整理梦幻MV合集时优先查看。');
+    this.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modalBack.classList.remove('show');});
+  modalBack.addEventListener('click',function(e){if(e.target===modalBack)modalBack.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalBack.classList.remove('show');});
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
